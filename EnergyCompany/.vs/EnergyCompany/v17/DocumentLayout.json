@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|c:\\users\\zxcho\\source\\repos\\energycompany\\energycompany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|solutionrelative:energycompany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|c:\\users\\zxcho\\source\\repos\\energycompany\\energycompany\\models\\energycompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|solutionrelative:energycompany\\models\\energycompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|c:\\users\\zxcho\\source\\repos\\energycompany\\energycompany\\models\\electricmeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|solutionrelative:energycompany\\models\\electricmeter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|c:\\users\\zxcho\\source\\repos\\energycompany\\energycompany\\collections\\mylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|solutionrelative:energycompany\\collections\\mylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|c:\\users\\zxcho\\source\\repos\\energycompany\\energycompany\\helpers\\datagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DFAF344-54CF-4496-B45E-7C587889394A}|EnergyCompany\\EnergyCompany.csproj|solutionrelative:energycompany\\helpers\\datagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Helpers\\DataGenerator.cs",
+              "RelativeDocumentMoniker": "EnergyCompany\\Helpers\\DataGenerator.cs",
+              "ToolTip": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Helpers\\DataGenerator.cs",
+              "RelativeToolTip": "EnergyCompany\\Helpers\\DataGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:33:48.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyList.cs",
+              "DocumentMoniker": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Collections\\MyList.cs",
+              "RelativeDocumentMoniker": "EnergyCompany\\Collections\\MyList.cs",
+              "ToolTip": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Collections\\MyList.cs",
+              "RelativeToolTip": "EnergyCompany\\Collections\\MyList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:33:34.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnergyCompany.cs",
+              "DocumentMoniker": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Models\\EnergyCompany.cs",
+              "RelativeDocumentMoniker": "EnergyCompany\\Models\\EnergyCompany.cs",
+              "ToolTip": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Models\\EnergyCompany.cs",
+              "RelativeToolTip": "EnergyCompany\\Models\\EnergyCompany.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:33:19.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ElectricMeter.cs",
+              "DocumentMoniker": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Models\\ElectricMeter.cs",
+              "RelativeDocumentMoniker": "EnergyCompany\\Models\\ElectricMeter.cs",
+              "ToolTip": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Models\\ElectricMeter.cs",
+              "RelativeToolTip": "EnergyCompany\\Models\\ElectricMeter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:33:12.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Program.cs",
+              "RelativeDocumentMoniker": "EnergyCompany\\Program.cs",
+              "ToolTip": "C:\\Users\\zxcho\\source\\repos\\EnergyCompany\\EnergyCompany\\Program.cs",
+              "RelativeToolTip": "EnergyCompany\\Program.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T16:32:49.75Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

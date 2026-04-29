@@ -1,0 +1,14 @@
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.AssemblyInfoInputs.cache
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.AssemblyInfo.cs
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.csproj.CoreCompileInputs.cache
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\bin\Debug\net8.0\EnergyCompany.exe
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\bin\Debug\net8.0\EnergyCompany.deps.json
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\bin\Debug\net8.0\EnergyCompany.runtimeconfig.json
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\bin\Debug\net8.0\EnergyCompany.dll
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\bin\Debug\net8.0\EnergyCompany.pdb
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.dll
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\refint\EnergyCompany.dll
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.pdb
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\EnergyCompany.genruntimeconfig.cache
+C:\Users\zxcho\source\repos\EnergyCompany\EnergyCompany\obj\Debug\net8.0\ref\EnergyCompany.dll
